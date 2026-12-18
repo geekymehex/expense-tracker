@@ -2,7 +2,7 @@
 
 A clean and responsive expense tracker built with **React** and **Vite**. Add your income and expenses, filter and search them, see where your money goes in a category chart, and switch between light and dark mode. All data is saved in the browser, so nothing is lost on refresh.
 
-[![Live Demo](https://expense-tracker-mu-six-63.vercel.app/)
+[![Live Demo] -> https://expense-tracker-mu-six-63.vercel.app/
 ![React](https://img.shields.io/badge/React-19-61dafb?style=for-the-badge&logo=react&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-646cff?style=for-the-badge&logo=vite&logoColor=white)
 

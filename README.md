@@ -8,7 +8,8 @@ A clean and responsive expense tracker built with **React** and **Vite**. Add yo
 
 **Live demo:** https://expense-tracker-mu-six-63.vercel.app/
 
-![Expense Tracker Screenshot](./screenshot.png)
+![Expense Tracker Screenshot](<img width="1920" height="1020" alt="Screenshot 2026-12-19 015225" src="https://github.com/user-attachments/assets/9cb9937e-cfd4-4a3c-94ae-29486c402ff8" />
+)
 
 ## Features
 

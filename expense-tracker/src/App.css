@@ -1,0 +1,355 @@
+:root {
+  --bg: #f1f5f9;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --primary: #6366f1;
+  --green: #16a34a;
+  --red: #dc2626;
+  --shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+}
+
+[data-theme='dark'] {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --border: #334155;
+  --shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.3s, color 0.3s;
+}
+
+.app {
+  max-width: 760px;
+  margin: 30px auto;
+  padding: 0 15px 40px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  padding: 20px 24px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow);
+}
+
+.header p {
+  opacity: 0.85;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.header .theme-btn {
+  padding: 8px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.header .theme-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.balance-card {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.balance-card .box {
+  background: var(--card);
+  padding: 16px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: var(--shadow);
+  border: 2px solid transparent;
+  transition: transform 0.15s, border-color 0.15s;
+}
+
+.balance-card .box.clickable {
+  cursor: pointer;
+}
+
+.balance-card .box.clickable:hover {
+  transform: translateY(-3px);
+}
+
+.balance-card .box.active {
+  border-color: var(--primary);
+}
+
+.balance-card h3 {
+  font-size: 14px;
+  color: var(--muted);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.balance-card p {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.balance-card small {
+  display: block;
+  margin-top: 6px;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.green { color: var(--green); }
+.red { color: var(--red); }
+
+.form {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow);
+}
+
+.form h2 {
+  font-size: 18px;
+}
+
+.form input,
+.form select,
+.toolbar select,
+.search-input {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+}
+
+.form input:focus,
+.form select:focus,
+.toolbar select:focus,
+.search-input:focus {
+  outline: 2px solid var(--primary);
+  border-color: transparent;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+}
+
+.form-row > * {
+  flex: 1;
+  min-width: 0;
+}
+
+.form-error {
+  color: var(--red);
+  font-size: 13px;
+}
+
+.form button,
+.filter-bar button,
+.item button,
+.tools button {
+  padding: 9px 16px;
+  border: none;
+  border-radius: 8px;
+  background: var(--primary);
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: opacity 0.15s;
+}
+
+.form button:hover,
+.filter-bar button:hover,
+.item button:hover,
+.tools button:hover {
+  opacity: 0.85;
+}
+
+.form button.cancel {
+  background: #94a3b8;
+}
+
+.type-toggle {
+  display: flex;
+  gap: 8px;
+}
+
+.type-toggle button {
+  flex: 1;
+  background: var(--bg);
+  color: var(--muted);
+  border: 1px solid var(--border);
+}
+
+.type-toggle button.expense.active {
+  background: var(--red);
+  color: white;
+  border-color: var(--red);
+}
+
+.type-toggle button.income.active {
+  background: var(--green);
+  color: white;
+  border-color: var(--green);
+}
+
+.chart {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow);
+}
+
+.chart .hint {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 0;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.filter-bar button {
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 6px 14px;
+}
+
+.filter-bar button.active {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.count {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.list {
+  list-style: none;
+}
+
+.item {
+  background: var(--card);
+  padding: 12px 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-left: 5px solid;
+  box-shadow: var(--shadow);
+}
+
+.item.income { border-color: var(--green); }
+.item.expense { border-color: var(--red); }
+
+.item small {
+  display: block;
+  color: var(--muted);
+  margin-top: 4px;
+  font-size: 13px;
+}
+
+.item .badge {
+  display: inline-block;
+  background: var(--bg);
+  color: var(--muted);
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+  margin-right: 8px;
+}
+
+.item .right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.item .right span {
+  font-weight: 700;
+  margin-right: 4px;
+}
+
+.item.income .right span { color: var(--green); }
+.item.expense .right span { color: var(--red); }
+
+.item button {
+  padding: 6px 12px;
+}
+
+.item button.delete {
+  background: #ef4444;
+}
+
+.empty {
+  text-align: center;
+  color: var(--muted);
+  padding: 20px;
+}
+
+.tools {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.tools button.danger {
+  background: #ef4444;
+}
+
+@media (max-width: 500px) {
+  .balance-card { gap: 8px; }
+  .balance-card .box { padding: 12px 6px; }
+  .balance-card p { font-size: 16px; }
+  .toolbar { flex-direction: column; }
+  .item { flex-direction: column; align-items: flex-start; gap: 8px; }
+}
